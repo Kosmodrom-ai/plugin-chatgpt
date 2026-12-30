@@ -3,7 +3,20 @@
   "mcpServers": {
     "kosmodrom": {
       "type": "streamable-http",
-      "url": "https://mcp.kosmodrom.ai"
+      "url": "https://mcp.kosmodrom.ai",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.kosmodrom.ai/oauth/authorize",
+            "tokenUrl": "https://mcp.kosmodrom.ai/oauth/token",
+            "registrationUrl": "https://mcp.kosmodrom.ai/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }

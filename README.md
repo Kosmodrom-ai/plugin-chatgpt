@@ -32,7 +32,7 @@ Deleting data and releasing versions happen only at the user's explicit request.
 | File | Purpose |
 |---|---|
 | `plugin.json` | Directory listing, test cases for the OpenAI review and release notes |
-| `mcp.json` | Address of the Kosmodrom MCP server |
+| `mcp.json` | Address of the Kosmodrom MCP server and its OAuth endpoints, required by the OpenAI portal |
 | `scripts/build.sh` | Builds `dist/kosmodrom-chatgpt-<version>.zip` for the [OpenAI plugin portal](https://platform.openai.com/plugins) |
 
 OpenAI accepts a ZIP rather than a link to a repository: after changing the listing or the test cases, raise `version`
