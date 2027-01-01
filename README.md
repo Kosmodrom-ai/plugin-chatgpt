@@ -41,7 +41,7 @@ domain verification token are entered in the portal and are never stored here.
 
 ## Other clients
 
-Kosmodrom plugins for [Cursor](https://github.com/Kosmodrom-ai/plugin-cursor), [VS Code and Copilot CLI](https://github.com/Kosmodrom-ai/plugin-vscode), [Gemini CLI](https://github.com/Kosmodrom-ai/plugin-gemini) and [Kimi Code](https://github.com/Kosmodrom-ai/plugin-kimi-code) live in their own repositories.
+Kosmodrom plugins for [Cursor](https://github.com/Kosmodrom-ai/plugin-cursor), [VS Code and Copilot CLI](https://github.com/Kosmodrom-ai/plugin-vscode), [Google Antigravity](https://github.com/Kosmodrom-ai/plugin-antigravity) and [Kimi Code](https://github.com/Kosmodrom-ai/plugin-kimi-code) live in their own repositories.
 
 ## License
 
