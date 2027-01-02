@@ -4,7 +4,7 @@
   "version": "1.1.0",
   "description": "Kosmodrom task tracker in ChatGPT: work queue, tasks, bugs, features, team chats and worklogs through the Kosmodrom MCP server.",
   "author": {
-    "name": "SOFTARTEL LIMITED",
+    "name": "Guzel Nizamova",
     "email": "info@kosmodrom.ai",
     "url": "https://www.kosmodrom.ai/en/"
   },
@@ -24,7 +24,7 @@
         "displayName": "Kosmodrom",
         "shortDescription": "Task tracker for product teams",
         "longDescription": "Kosmodrom is a task tracker for product teams. With this plugin ChatGPT works in your Kosmodrom workspace on your behalf: it shows your work queue and task cards, finds tasks, bugs and features, reads specifications, relations, team chats, worklogs and the code context of tasks, creates tasks and bugs, moves tasks through their workflow, posts to team chats, reads meeting summaries and keeps agent memory notes.\n\nWho it is for: product managers, analysts, developers and QA engineers whose team plans and tracks work in Kosmodrom.\n\nHow it works: you sign in to Kosmodrom with OAuth and choose read-only or read and write access. ChatGPT sees only the companies, products and data your Kosmodrom account can access, and acts within your role's privileges. Your work queue, tasks, features, questions waiting for your reply and meetings are shown as interactive cards; a button on a card sends a message to the conversation, and ChatGPT does the rest there.\n\nLimitations: write tools change shared team data, so ChatGPT asks before acting; deletion and version release are irreversible and happen only at your explicit request. Names, titles and texts stay in the language of your workspace. Access can be revoked at any time in your Kosmodrom profile, Sessions and access tab.",
-        "developerName": "SOFTARTEL LIMITED",
+        "developerName": "Guzel Nizamova",
         "category": "Productivity",
         "capabilities": [
           "Work queue",
