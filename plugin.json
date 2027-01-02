@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kosmodrom",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Kosmodrom task tracker in ChatGPT: work queue, tasks, bugs, features, team chats and worklogs through the Kosmodrom MCP server.",
   "author": {
     "name": "SOFTARTEL LIMITED",
@@ -23,7 +23,7 @@
       "interface": {
         "displayName": "Kosmodrom",
         "shortDescription": "Task tracker for product teams",
-        "longDescription": "Kosmodrom is a task tracker for product teams. With this plugin ChatGPT works in your Kosmodrom workspace on your behalf: it shows your work queue and task cards, finds tasks, bugs and features, reads specifications, relations, team chats, worklogs and the code context of tasks, creates tasks and bugs, moves tasks through their workflow, posts to team chats and keeps agent memory notes.\n\nWho it is for: product managers, analysts, developers and QA engineers whose team plans and tracks work in Kosmodrom.\n\nHow it works: you sign in to Kosmodrom with OAuth and choose read-only or read and write access. ChatGPT sees only the companies, products and data your Kosmodrom account can access, and acts within your role's privileges. Your work queue and task cards are shown as interactive widgets; actions from a widget are sent back to the conversation for confirmation.\n\nLimitations: write tools change shared team data, so ChatGPT asks before acting; deletion and version release are irreversible and happen only at your explicit request. Names, titles and texts stay in the language of your workspace. Access can be revoked at any time in your Kosmodrom profile, Sessions and access tab.",
+        "longDescription": "Kosmodrom is a task tracker for product teams. With this plugin ChatGPT works in your Kosmodrom workspace on your behalf: it shows your work queue and task cards, finds tasks, bugs and features, reads specifications, relations, team chats, worklogs and the code context of tasks, creates tasks and bugs, moves tasks through their workflow, posts to team chats, reads meeting summaries and keeps agent memory notes.\n\nWho it is for: product managers, analysts, developers and QA engineers whose team plans and tracks work in Kosmodrom.\n\nHow it works: you sign in to Kosmodrom with OAuth and choose read-only or read and write access. ChatGPT sees only the companies, products and data your Kosmodrom account can access, and acts within your role's privileges. Your work queue, tasks, features, questions waiting for your reply and meetings are shown as interactive cards; a button on a card sends a message to the conversation, and ChatGPT does the rest there.\n\nLimitations: write tools change shared team data, so ChatGPT asks before acting; deletion and version release are irreversible and happen only at your explicit request. Names, titles and texts stay in the language of your workspace. Access can be revoked at any time in your Kosmodrom profile, Sessions and access tab.",
         "developerName": "SOFTARTEL LIMITED",
         "category": "Productivity",
         "capabilities": [
@@ -38,7 +38,7 @@
         "termsOfServiceURL": "https://www.kosmodrom.ai/en/terms/",
         "defaultPrompt": [
           "What is in my Kosmodrom work queue?",
-          "Open task #1970 in Kosmodrom.",
+          "Which Kosmodrom questions are waiting for my reply?",
           "Find Kosmodrom tasks about maintenance plans."
         ],
         "brandColor": "#0B5CFF",
@@ -55,13 +55,13 @@
               "description": "Show the user's work queue",
               "prompt": "What is on my plate in Kosmodrom?",
               "tools_triggered": "product_list, feed_work_queue",
-              "expected_behavior": "Shows the work queue widget of the signed-in user with their tasks grouped by urgency and state, for example task #1995 \"Analyze requirements and define data model for accountant access\" in progress."
+              "expected_behavior": "Shows the work queue card of the signed-in user: their tasks by stage - to approve, to do, to review, to test - with priorities and links to Kosmodrom. An empty stage is not shown."
             },
             {
               "description": "Open a task card",
               "prompt": "Open task #1970 in Kosmodrom.",
               "tools_triggered": "task_context",
-              "expected_behavior": "Shows the task card widget for #1970 \"Analyse telematics event data and define score calculation requirement\" with status, assignee, feature and specification, and a link to the task in Kosmodrom."
+              "expected_behavior": "Shows the task card for #1970 \"Analyse telematics event data and define score calculation requirements\" with its status, feature and specification, and a link to the task in Kosmodrom."
             },
             {
               "description": "Find tasks by topic",
@@ -73,7 +73,7 @@
               "description": "Report a bug",
               "prompt": "Log a bug in the FleetPulse Web dashboard: the driver score page shows an empty chart for new drivers.",
               "tools_triggered": "product_list, feature_search, create_rules, bug_create",
-              "expected_behavior": "Asks to confirm the bug title and description, then creates the bug as a draft in a matching feature and returns its key and link."
+              "expected_behavior": "Agrees the bug title and description with the user, then creates the bug in a matching feature of the FleetPulse Web dashboard and returns its key and link. The bug is published right away: it goes to the approver or to the assignee."
             },
             {
               "description": "Summarize logged time",
@@ -101,7 +101,7 @@
         "commerce_description": "Kosmodrom does not sell products or process payments in ChatGPT."
       },
       "publication": {
-        "release_notes": "Initial release: work queue and task card widgets, task, bug and feature search and context, task creation and workflow transitions, team chats, worklogs and agent memory."
+        "release_notes": "First release: cards for the work queue, tasks, features, questions and meetings; search and context for tasks, bugs and features; task creation and workflow transitions; team chats, meeting summaries, worklogs and agent memory; a confirmation before deletion and version release."
       }
     }
   }
